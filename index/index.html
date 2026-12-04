@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>Donuteats</title>
+
+<h1 style=text-align:center;>Hi, Welcome explore Our menu>.<</h1>
+<h6 style=text-align:center;>| HOME | ABOUT | ADDRESS |
+<hr>
+<h1><small>HI This is our menu</small></h1>
+<p><small>explore our menu we have</small></p>
+
+
+<style>
+    {
+        margin: 0;
+        padding: 0;
+        box-sizing:border-box;
+        font-family: Arial, sans-serif;
+    }
+    
+    body {
+        background-color:lightblue;
+        
+    }
+    
+    nav {
+        background-color:seagreen;
+        padding: 0;
+        box-sizing: boarder-box;
+        display:flex;
+        juatify-content: space-between;
+        aligm-items: center;
+        flex-wrap: wrap;
+    }
+    
+    .logo {
+        font-size:26px;
+        font-weight:bold;
+        color:white;
+    }
+    
+    .dropdown {
+        position:relative;
+        display:inline-block;
+    }
+    
+    .dropbtn {
+        background-color:pink;
+        color:white;
+        padding:10px 16px;
+        font-size:15px;
+        border:none;
+        cursor:pointer;
+    
+    }
+    
+    .dropdown-content {
+        display:none;
+        position:absolute;
+        background-color:plum;
+        min-width: 160px;
+        z-index: 1;
+    }
+    .dropdown-content a {
+        color: black;
+        padding: 12px 16px
+        text-decoration: none;
+        display:block;
+    }
+    
+    .dropdown-content a:hover {
+      background-color:lightgreen;
+    }
+    
+    .dropdown:hover .dropdown-contnent {
+      
+    display:block;
+    }
+    
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background-linear-gradient(90deg,red,orange,yellow,green,blue,violet);color:white;
+      
+    }
+    
+    h2 {
+        text-align:center;
+        margin: 30px 0 10px;
+        color:white;
+    }
+    
+    .menu-container {
+        display: grid;
+        grid-template-column:repeat(auto-fit, minmax(220px, 1fr));
+        gap:20px;
+        padding:20px;
+        max-width:1000px
+        margin: 0 auto;
+    }
+    
+    .card {
+        background-color:white;
+        border: 3px solid darkseagreen;
+        border-radius: 12px;
+        padding: 15px;
+        text-align: center;
+        
+      }
+      
+      .card img {
+        width: 100%;
+        height: 140px;
+        object-fit:cover;
+        border-radius: 8px;
+        margin-bottom: 10px;
+      }
+      
+      .card h3 {
+        color:indigo;
+        margin-bottom: 6px;
+    
+      }
+      
+      .card p {
+        color: saddlebrown;
+        margin-bottom:6px;
+      }
+      
+      .price {
+        font-weight:bold;
+        color:darkgreen;
+        font-size: 18px;
+        
+      }
+      
+      footer {
+        text-align:center;
+        padding: 20px
+        background-color: saddlebrown;
+        color:white;
+        margin-top: 30px;
+      }
+      
+      button {
+        margin:26px;
+        padding:24;
+        border-radius:5px;
+        background-color:lavender;
+        border:none;
+        color:white;
+        font-size;
+      }
+      
+      .change {
+        background-color:darkseagreen;
+        margin:23px;
+        padding:22;
+      }
+</style>
+</head>
+<body>
+    <nav>
+        <div class="logo">Donut Eats</div>
+        <div class="dropdown">
+            <button class="dropbtn">Menu</button>
+        
+        <div class="dropdown-content">
+            <a href="#about">about</a>
+            <a href="#address">address</a>
+            <a href="#info">information</a>
+        </div>
+        </div>
+    </nav>
+    
+    <header>
+        <h1>Donut Eats</h1>
+        <p>sweet donuts & creamy milk tea for everyone</p>
+    </header>
+    
+    <h2>Donut Flavors</h2>
+    <div class="menu-container">
+        <div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbkaxwDLnBIcqd78qeUDPW3pqhaqU9WcXPcCqeBtiWGQ&s=10" alt="matcha Donuts">
+<h3>matcha</h3>
+<p>Rich Matcha Flavour</P>
+<p class="price">65php</p>
+<button>order</button>
+        </div>
+        <div Class="card">
+            <img
+                <div class="menu-container">
+                <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0Ix9VDahCMOiVW_zaA4omY9uKAPfCTIpRCuvJcMDFbg&s=10" alt="Matcha flavour milktea drinks">
+                <h3>matcha milk tea</h3>
+                <P>rich in sweetness like rosy</p>
+                <p>55php</p>
+                <button onmouseover="changeColor(this)" onmouseout="backToNormal(this)">Order</button>
+                </div>
+                <div Class="card">
+                    <img
+                        
+                      <div class="menu-container">
+                        <div class="card">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvVkAM5pMW1BHjYJaawEThRMWTerfyFAEGVAZU9Aixmg&s=10" alt="sour cream glaze donut">
+                            <h3>Sour Glaze</h3>
+                            <p>glaze donut</p>
+                            <p>35php</p>
+                            <button onmouseover="changeColor(this)" onmouseout="backToNormal(this)">Order</button>
+
+                        </div>
+                        <div Class="card">        
+                        
+                    <p>Donuts Eats - ALL are Welcome here
+                    
+               
+               </footer>
+</body>
+<script>
+    
+    function changeColor(btn) {
+    btn.classList.add('change')
+    }
+    
+    function backToNormal(btn) {
+    btn.classList.remove('change')
+    }
+    
+</script>
+
+</html>
